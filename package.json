@@ -61,7 +61,7 @@
     "@dr.pogodin/eslint-configs": "0.4.0",
     "@types/react": "19.3.3",
     "dayjs": "1.11.23",
-    "eslint": "10.15.0",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.1.9",
     "eslint-import-resolver-typescript": "4.4.6",
     "eslint-plugin-import": "2.32.0",
@@ -70,7 +70,7 @@
     "prettier": "3.10.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "typescript": "7.0.2"
   },
   "resolutions": {
